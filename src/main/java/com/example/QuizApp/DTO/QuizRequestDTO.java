@@ -1,6 +1,6 @@
-package com.example.LMS.DTO;
+package com.example.QuizApp.DTO;
 
-import com.example.LMS.entity.Quiz;
+import com.example.QuizApp.entity.Quiz;
 
 import lombok.Data;
 import lombok.NoArgsConstructor;

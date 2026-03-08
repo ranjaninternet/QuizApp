@@ -1,4 +1,4 @@
-package com.example.LMS.entity;
+package com.example.QuizApp.entity;
 
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.Id;

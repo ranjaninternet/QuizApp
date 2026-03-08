@@ -1,4 +1,4 @@
-package com.example.LMS.DTO;
+package com.example.QuizApp.DTO;
 
 import org.antlr.v4.runtime.misc.NotNull;
 

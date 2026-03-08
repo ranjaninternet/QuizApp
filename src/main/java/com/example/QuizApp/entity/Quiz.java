@@ -1,4 +1,4 @@
-package com.example.LMS.entity;
+package com.example.QuizApp.entity;
 
 import java.util.List;
 
