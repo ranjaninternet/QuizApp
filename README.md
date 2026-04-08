@@ -1,6 +1,5 @@
 # Quiz Project (Spring Boot)
 
-This is my Quiz backend project built with Spring Boot.  
 The goal of this project is to create and manage quizzes with questions and options, and let users submit answers to get a result.
 
 I built this project mainly to practice:
@@ -23,7 +22,7 @@ I built this project mainly to practice:
 
 ### 1) Data Model (Entities)
 
-I created these entities:
+created these entities:
 - `Quiz`
   - fields: `title`, `description`, `difficulty`
   - has many `Question`
@@ -39,7 +38,7 @@ I created these entities:
 
 ### 2) DTO Layer
 
-I added DTOs for request and response handling, including:
+Added DTOs for request and response handling, including:
 - quiz create/update request
 - quiz response and summary
 - question and option request/response
@@ -50,12 +49,12 @@ This helps avoid exposing entity objects directly in APIs.
 
 ### 3) Repository Layer
 
-I added repository interfaces/classes for:
+Added repository interfaces/classes for:
 - `QuizRepository`
 - `QuestionRepository`
 - `OptionRepository`
 
-`QuizRepository` includes a custom query method to fetch quiz + questions + options together.
+
 
 ### 4) Service Layer
 
@@ -77,67 +76,6 @@ I added repository interfaces/classes for:
 - delete quiz (admin)
 - submit quiz answers
 
-Role checks using `@PreAuthorize` and authority checks are started in controller methods.
 
-## Current API Endpoints (Planned/Implemented in Controller)
 
-- `GET /quizzes`
-- `GET /quizzes/{id}`
-- `POST /quizzes`
-- `PUT /quizzes/{id}`
-- `DELETE /quizzes/{id}`
-- `POST /quizzes/{id}/submit`
-
-## Project Structure
-
-```text
-src/main/java/com/example/QuizApp/
-  controller/
-  service/
-  Repository/
-  entity/
-  DTO/
-src/main/resources/
-  application.properties
-pom.xml
-```
-
-## How to Run
-
-1. Clone the project
-2. Make sure Java 21 is installed
-3. Run with Maven wrapper:
-
-```bash
-./mvnw spring-boot:run
-```
-
-Or build first:
-
-```bash
-./mvnw clean install
-```
-
-## Important Note (Current Status)
-
-This project is currently in development and still needs cleanup/fixes before it can run successfully end-to-end.
-
-Examples of pending work:
-- missing or incorrect imports in multiple files
-- some class/interface declarations need correction
-- naming/typo issues in a few DTO files
-- missing Spring Boot application starter class
-- security configuration is not fully set up yet
-
-So this README explains what has been developed in code design and structure, while final stabilization is still in progress.
-
-## Next Improvements
-
-- fix compilation issues and imports
-- add main application class and run configuration
-- complete validation annotations and DTO consistency
-- finalize Spring Security config for roles
-- add global exception handling
-- add unit/integration tests
-- add API documentation (Swagger/OpenAPI)
 
